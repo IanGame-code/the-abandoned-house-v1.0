@@ -1,2 +1,4 @@
 # the-abandoned-house-v1.0
-A psychological horror visual novel where players explore a mysterious abandoned house, uncover hidden secrets, collect items, and discover 5 different endings based on their choices.
+Psychological horror visual novel with 5 different endings. Explore the abandoned house, uncover its secrets, and discover the truth.
+
+Developed by IanGameplay.
